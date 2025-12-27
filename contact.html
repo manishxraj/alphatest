@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Wanderlust Travels</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-plane-departure"></i>
+                <span>Wanderlust Travels</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you and help plan your next adventure</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section style="padding: 5rem 0; background: var(--background-alt);">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Call Us</h3>
+                    <p>+1 (555) 123-4567</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">Mon-Fri: 9AM - 6PM EST</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>info@wanderlust.com</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">We reply within 24 hours</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>123 Travel Street</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">New York, NY 10001</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section style="padding: 5rem 0;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: start;">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="margin-bottom: 1rem; color: var(--text-dark);">Send Us a Message</h2>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Fill out the form below and our team will get back to you as soon as possible.</p>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="booking">Booking Information</option>
+                                <option value="custom">Custom Trip Planning</option>
+                                <option value="support">Customer Support</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="destination">Interested Destination</label>
+                            <input type="text" id="destination" name="destination" placeholder="e.g., Paris, Bali, Tokyo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your travel plans or questions..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Additional Info -->
+                <div>
+                    <h2 style="margin-bottom: 1rem; color: var(--text-dark);">Frequently Asked Questions</h2>
+                    <p style="color: var(--text-light); margin-bottom: 2rem;">Quick answers to common questions</p>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">
+                            <i class="fas fa-question-circle"></i> How far in advance should I book?
+                        </h3>
+                        <p style="color: var(--text-light); line-height: 1.6;">We recommend booking at least 3-6 months in advance for international trips to get the best rates and availability.</p>
+                    </div>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">
+                            <i class="fas fa-question-circle"></i> Do you offer group discounts?
+                        </h3>
+                        <p style="color: var(--text-light); line-height: 1.6;">Yes! Groups of 6 or more travelers can enjoy special discounted rates. Contact us for a custom quote.</p>
+                    </div>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">
+                            <i class="fas fa-question-circle"></i> What's your cancellation policy?
+                        </h3>
+                        <p style="color: var(--text-light); line-height: 1.6;">Cancellations made 30+ days before departure receive a full refund. Within 30 days, fees may apply depending on the booking.</p>
+                    </div>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow);">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">
+                            <i class="fas fa-question-circle"></i> Can you create custom itineraries?
+                        </h3>
+                        <p style="color: var(--text-light); line-height: 1.6;">Absolutely! We specialize in creating personalized travel experiences tailored to your interests and budget.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="padding: 5rem 0; background: var(--background-alt);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Our Office</h2>
+                <p>Drop by our headquarters in New York City</p>
+            </div>
+            <div style="background: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg); height: 400px; display: flex; align-items: center; justify-content: center;">
+                <div style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-map-marked-alt" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3 style="color: var(--text-dark); margin-bottom: 0.5rem;">Interactive Map</h3>
+                    <p style="color: var(--text-light);">123 Travel Street, New York, NY 10001</p>
+                    <p style="color: var(--text-light); margin-top: 1rem;">In a real application, this would display an interactive Google Map</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Hours -->
+    <section style="padding: 5rem 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Office Hours</h2>
+                <p>When you can reach us</p>
+            </div>
+            <div style="max-width: 600px; margin: 0 auto; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow);">
+                <div style="display: flex; justify-content: space-between; padding: 1rem; border-bottom: 1px solid var(--border-color);">
+                    <span style="font-weight: 600; color: var(--text-dark);">Monday - Friday</span>
+                    <span style="color: var(--primary-color);">9:00 AM - 6:00 PM EST</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 1rem; border-bottom: 1px solid var(--border-color);">
+                    <span style="font-weight: 600; color: var(--text-dark);">Saturday</span>
+                    <span style="color: var(--primary-color);">10:00 AM - 4:00 PM EST</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 1rem;">
+                    <span style="font-weight: 600; color: var(--text-dark);">Sunday</span>
+                    <span style="color: var(--text-light);">Closed</span>
+                </div>
+                <div style="margin-top: 1.5rem; padding: 1rem; background: var(--background-alt); border-radius: 8px;">
+                    <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 0.5rem;">
+                        <i class="fas fa-info-circle" style="color: var(--primary-color);"></i> Emergency Support
+                    </p>
+                    <p style="color: var(--text-light); font-size: 0.95rem;">For travelers on active trips, our 24/7 emergency hotline is always available at +1 (555) 911-HELP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section style="padding: 5rem 0; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Follow Our Adventures</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9;">Join our community and get daily travel inspiration</p>
+            <div class="social-links" style="justify-content: center; gap: 1.5rem;">
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3><i class="fas fa-plane-departure"></i> Wanderlust Travels</h3>
+                    <p>Your trusted partner in creating unforgettable travel experiences around the world.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="#">Paris</a></li>
+                        <li><a href="#">Bali</a></li>
+                        <li><a href="#">Santorini</a></li>
+                        <li><a href="#">Maldives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@wanderlust.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Travels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
